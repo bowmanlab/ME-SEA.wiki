@@ -12,7 +12,7 @@ Chlorophyll a is the primary photosynthetic pigment found in all autotrophic org
 ...
 ## Lipids
 
-Lipids function as primary components of cell membranes. Specific types of lipids are synthesized depending on the microbes and nutrients present, so measuring the concentrations of the different lipids can provide information regarding these conditions. Lipid measurements also provide a stock concentration reference for lipid production rates measured via radioisotope labeling.
+Lipids function as primary components of cell membranes. Specific types of lipids are synthesized depending on the microbes and nutrients present, so measuring concentrations of the different lipids can provide information regarding these conditions. Lipid measurements also provide a stock concentration reference for lipid production rates measured via radioisotope labeling.
 
 ## O2/Ar
 
