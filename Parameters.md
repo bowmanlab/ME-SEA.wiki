@@ -1,7 +1,7 @@
 # Standing Stocks
 ## Chlorophyll a
 Chlorophyll a is the primary photosynthetic pigment found in all autotrophic organisms. In marine ecosystems, it serves as a key indicator of autotrophic biomass and overall primary productivity. Measuring chlorophyll a concentrations can provide insight into the health and dynamics of the microbial communities, which forms the base of the marine food web. Chlorophyl a can be used as an effective indicator of nutrient availability because of the direct correlation between increased nutrient concentration and algal growth.
-...
+
 ## Dissolved Inorganic Nutrients
 ...
 ## POC
