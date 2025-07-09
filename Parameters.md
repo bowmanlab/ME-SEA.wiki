@@ -26,7 +26,7 @@ We measured biologically cycled oxygen to understand the relative magnitudes of 
 ## ATP
 
 We measured microbial adenosine triphosphate (ATP) in seawater through filtration and extraction. When consumed in a metabolic process, ATP converts either to adenosine diphosphate (ADP) or to adenosine monophosphate (AMP). Other processes regenerate ATP. It is also a precursor to DNA and RNA and is used as a coenzyme. HPLC measurements taken can give ATP, ADP, and AMP quantities to assess metabolic rates. 
-...
+
 ## Community Structure
 # Rates
 ## Respiration
