@@ -12,7 +12,7 @@ Dissolved organic carbon is produced primarily through autotrophic activity, and
 
 ## DON/P
 
-Dissolved organic nitrogen and phosphorus are necessary for the growth of most marine phytoplankton. 
+
 
 ## Lipids
 
