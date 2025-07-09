@@ -7,7 +7,9 @@ Chlorophyll a is the primary photosynthetic pigment found in all autotrophic org
 ## POC
 ...
 ## DOC
-...
+
+Dissolved organic carbon is produced primarily through autotrophic activity, and is crucial for marine heterotrophic bacteria who use it largely for their energy needs. It also provides microbial heterotrophs with a means for growth. Using DOC concentration measurements as a reference for bacterial production rates, alongside bacterial respiration rates, we are able to better understand bacterial energy efficiency in our oceans.
+
 ## DON/P
 ...
 ## Lipids
