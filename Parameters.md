@@ -10,6 +10,10 @@ Chlorophyll a is the primary photosynthetic pigment found in all autotrophic org
 ...
 ## DON/P
 ...
+## Lipids
+
+Lipids function as primary components of cell membranes. Specific types of lipids are synthesized depending on the microbes and nutrients present, so measuring the concentrations of these different lipids can provide insight to these conditions. Measuring lipid concentrations also provides context for lipid production rates measured via radioisotope labeling.
+
 ## O2/Ar
 
 We measured biologically cycled oxygen to understand the relative magnitudes of net autotrophy and heterotrophy at our sample sites. To do this, we used a membrane inlet mass spectrometer to measure dissolved oxygen (O2) and argon (Ar). O2 and Ar are both cycled physically in the ocean through wave action and interaction with the atmosphere. These two gases have similar solubility, diffusivity, and temperature dependence characteristics; however, argon is biologically inert, whereas oxygen is cycled biologically through photosynthesis and respiration. We measured the ratio of these two dissolved gases in our seawater samples and compared these ratios to those at saturation. We used these ratios to calculate the amount of biologically cycled oxygen in our samples ([O2]bio). A net positive [O2]bio indicates net autotrophy (oxygen production, above saturation) and a net negative [O2]bio indicates net heterotrophy (oxygen consumption, below saturation)
